@@ -897,14 +897,14 @@ class ComposerStaticInit78da62d38d10ed3a5083c0b06901241f
         'Database\\Seeders\\' => 
         array (
             0 => __DIR__ . '/../..' . '/database/seeders',
-            1 => __DIR__ . '/..' . '/laravel/pint/database/seeders',
-            2 => __DIR__ . '/..' . '/tightenco/duster/database/seeders',
+            1 => __DIR__ . '/..' . '/tightenco/duster/database/seeders',
+            2 => __DIR__ . '/..' . '/laravel/pint/database/seeders',
         ),
         'Database\\Factories\\' => 
         array (
             0 => __DIR__ . '/../..' . '/database/factories',
-            1 => __DIR__ . '/..' . '/laravel/pint/database/factories',
-            2 => __DIR__ . '/..' . '/tightenco/duster/database/factories',
+            1 => __DIR__ . '/..' . '/tightenco/duster/database/factories',
+            2 => __DIR__ . '/..' . '/laravel/pint/database/factories',
         ),
         'DanHarrin\\LivewireRateLimiting\\' => 
         array (
@@ -1001,8 +1001,8 @@ class ComposerStaticInit78da62d38d10ed3a5083c0b06901241f
         'App\\' => 
         array (
             0 => __DIR__ . '/../..' . '/app',
-            1 => __DIR__ . '/..' . '/laravel/pint/app',
-            2 => __DIR__ . '/..' . '/tightenco/duster/app',
+            1 => __DIR__ . '/..' . '/tightenco/duster/app',
+            2 => __DIR__ . '/..' . '/laravel/pint/app',
         ),
         'AnourValar\\EloquentSerialize\\' => 
         array (
