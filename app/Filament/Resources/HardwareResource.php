@@ -129,7 +129,7 @@ class HardwareResource extends Resource
                     ->hint('Tanggal pembelian Server'),
 
                 Forms\Components\Toggle::make('current')
-                    ->label('Currently Used')
+                    ->label('Currently')
                     ->onColor('success')
                     ->offColor('danger')
                     ->onIcon('heroicon-o-check')
