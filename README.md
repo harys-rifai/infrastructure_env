@@ -41,8 +41,7 @@
 ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) 
 ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) 
 ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) 
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/haris-rifai) 
+ 
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/harys-rifai)  
 ## 📊 GitHub Stats
 ![](https://github-readme-stats.vercel.app/api?username=harys-rifai&theme=dark&hide_border=false&include_all_commits=true&count_private=true)  
@@ -56,24 +55,21 @@
 🔭 Currently working remotely on **Data Engineering & Cloud Projects**  
 🌱 Learning **AWS & Cloud Architecture**  
 👯 Open to collaborate on **ETL pipelines, DevOps, and MIS solutions**  
-💬 Ask me about **Oracle, PostgreSQL, MySQL, and Data Engineering workflows**  
-📫 Reach me via [LinkedIn](https://linkedin.com/in/haris-rifai)  
+💬 Ask me about **Oracle, PostgreSQL, MySQL, and Data Engineering workflows**   
 ⚡ Fun fact: I turn complex data into simple squad-style insights  
 
 ✍️ Squad-Style Commit Captions
 - "🔥 Drop the script, raise the legacy — Oracle tuned, squad approved."  
 - "📦 Backup done, stress gone — DB squad sleeps easy tonight."  
 - "🧹 Cleaned up sessions like a Jaksel barber — sharp, fast, no drama." 
-📅 Contribution Calendar
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=harys-rifai&theme=github-compact)](https://github.com/harys-rifai)
+📅 Contribution Calendar 
 
 # GIT-APP_PROD_DBA
 ## Getting started
 To make it easy for you to get started with GitLab, here's a list of recommended next steps.
 Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
 ## Add your files 
-cd existing_repo
-git remote add origin https://github.com/harys-rifai/lv9dba.git
+cd existing_repo 
 git branch -M main
 git push -uf origin main
 ## Integrate with your tools
@@ -81,10 +77,8 @@ echo "# pru-coded" >> README.md
 git init
 git add README.md
 git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/harys-rifai/lv9dba.git
-git push -u origin main
-- [ ] [Set up project integrations]https://github.com/harys-rifai/lv9dba.git
+git branch -M main 
+git push -u origin main 
 
 ## Collaborate with your team
 
@@ -92,13 +86,11 @@ https://gitlab.com/mac0285
 ## Test and Deploy
 
 Use the built-in continuous integration in GitLab.
-
-- [ ] [Get started with GitLab CI/CD](https://gitlab.com/mac0285) 
+ 
 ***
 
 # Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to[(https://gitlab.com/mac0285)](https://gitlab.com/mac0285) for this template.
+ 
 
 ## Suggestions for a good README
  
